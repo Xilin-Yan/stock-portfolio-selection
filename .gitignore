@@ -1,0 +1,9 @@
+# Only public analysis files belong in this checkout.
+*
+!.gitignore
+!README.md
+!analysis.md
+!summarize.py
+!test_summarize.py
+!validation.csv
+!weighting.svg
