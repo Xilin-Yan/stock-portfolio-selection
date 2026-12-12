@@ -1,7 +1,5 @@
 # Stock selection from company fundamentals
 
-**Xilin Yan** · UC Berkeley
-
 Once a model ranks the stocks, how much does position sizing change portfolio returns?
 
 I compared classification and regression models using quarterly financial data from over 4,000 companies. To isolate the effect of position size, I kept each model's 12 highest-ranked stocks fixed within each validation fold and changed only their weights.
