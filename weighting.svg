@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 298" width="1024" height="298" role="img">
+<title>Mean validation returns and concentration by weighting rule</title>
+<desc>Five-fold mean price returns for two regressions and the share in the top three positions.</desc>
+<rect width="1024" height="298" rx="12" fill="#f5f8fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#192f42" font-size="18">
+<path d="M26 72 H998" stroke="#cbd6dd"/>
+<text x="26" y="45" text-anchor="start" font-size="18" font-weight="700">Weighting</text>
+<text x="170" y="45" text-anchor="start" font-size="18" font-weight="700">Primary return</text>
+<text x="170" y="269" text-anchor="start" font-size="15" font-weight="400">-15%</text>
+<text x="335" y="269" text-anchor="end" font-size="15" font-weight="400">0%</text>
+<text x="458" y="45" text-anchor="start" font-size="18" font-weight="700">Alternate return</text>
+<text x="458" y="269" text-anchor="start" font-size="15" font-weight="400">-15%</text>
+<text x="623" y="269" text-anchor="end" font-size="15" font-weight="400">0%</text>
+<text x="744" y="45" text-anchor="start" font-size="18" font-weight="700">Top three share</text>
+<text x="744" y="269" text-anchor="start" font-size="15" font-weight="400">0%</text>
+<text x="909" y="269" text-anchor="end" font-size="15" font-weight="400">100%</text>
+<text x="26" y="114" text-anchor="start" font-size="18" font-weight="400">Equal</text>
+<rect x="170" y="99" width="165" height="18" fill="#e0e7ec"/>
+<rect x="253.38" y="99" width="81.62" height="18" fill="#b6512a"/>
+<text x="428" y="114" text-anchor="end" font-size="18" font-weight="700">−7.42%</text>
+<rect x="458" y="99" width="165" height="18" fill="#e0e7ec"/>
+<rect x="500.46" y="99" width="122.54" height="18" fill="#b6512a"/>
+<text x="716" y="114" text-anchor="end" font-size="18" font-weight="700">−11.14%</text>
+<rect x="744" y="99" width="165" height="18" fill="#e0e7ec"/>
+<rect x="744.00" y="99" width="41.25" height="18" fill="#08796e"/>
+<text x="1002" y="114" text-anchor="end" font-size="18" font-weight="700">25.00%</text>
+<text x="26" y="172" text-anchor="start" font-size="18" font-weight="400">Linear</text>
+<rect x="170" y="157" width="165" height="18" fill="#e0e7ec"/>
+<rect x="286.38" y="157" width="48.62" height="18" fill="#b6512a"/>
+<text x="428" y="172" text-anchor="end" font-size="18" font-weight="700">−4.42%</text>
+<rect x="458" y="157" width="165" height="18" fill="#e0e7ec"/>
+<rect x="507.17" y="157" width="115.83" height="18" fill="#b6512a"/>
+<text x="716" y="172" text-anchor="end" font-size="18" font-weight="700">−10.53%</text>
+<rect x="744" y="157" width="165" height="18" fill="#e0e7ec"/>
+<rect x="744.00" y="157" width="69.81" height="18" fill="#08796e"/>
+<text x="1002" y="172" text-anchor="end" font-size="18" font-weight="700">42.31%</text>
+<text x="26" y="230" text-anchor="start" font-size="18" font-weight="400">Geometric</text>
+<rect x="170" y="215" width="165" height="18" fill="#e0e7ec"/>
+<rect x="313.66" y="215" width="21.34" height="18" fill="#b6512a"/>
+<text x="428" y="230" text-anchor="end" font-size="18" font-weight="700">−1.94%</text>
+<rect x="458" y="215" width="165" height="18" fill="#e0e7ec"/>
+<rect x="475.27" y="215" width="147.73" height="18" fill="#b6512a"/>
+<text x="716" y="230" text-anchor="end" font-size="18" font-weight="700">−13.43%</text>
+<rect x="744" y="215" width="165" height="18" fill="#e0e7ec"/>
+<rect x="744.00" y="215" width="144.41" height="18" fill="#08796e"/>
+<text x="1002" y="230" text-anchor="end" font-size="18" font-weight="700">87.52%</text>
+</g></svg>
